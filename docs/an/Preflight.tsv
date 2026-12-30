@@ -1,0 +1,11 @@
+﻿Caso	CI	Configuración	Modo	Versión	SHA de muestra	Salida	Resultado
+1	1	Debug	Fixed	4.1.0.0	coincide	0	Aceptado
+2	1	STABLE	Fixed	4.1.0.0	coincide	0	Aceptado
+3	1	ALPHA	Fixed	4.1.0.0	coincide	0	Aceptado
+4	1	Debug	Blocked		coincide	1	ANR STOP: ValueError CI is blocked unless explicit Fixed version is supplied
+5	1	Debug	Fixed		coincide	1	ANR STOP: ValueError CI is blocked unless explicit Fixed version is supplied
+6	1	Debug	Fixed	4.1.0.0	distinto	1	ANR STOP: ValueError Installed CoreCompile changed: regenerate and review override before Build
+7	1	Release	Fixed	4.1.0.0	coincide	1	ANR STOP: ValueError Unknown managed configuration
+8	0	Debug	Fixed	4.1.0.0	coincide	1	ANR STOP: ValueError Local build must allocate a new version
+9	0	Debug	Local		coincide	0	Aceptado
+10	1	Debug	Fixed	4.2.0.0	coincide	0	Aceptado
