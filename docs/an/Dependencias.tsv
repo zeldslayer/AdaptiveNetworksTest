@@ -1,0 +1,15 @@
+﻿Elemento	Versión o estado	SHA256 o condición
+CSUtil.Commons.dll	1.0.7485.17154	6d10c03f3cf1ece2c523c963cb271cbd54ff9630c81f40ec336bd2b6e92a116c
+FbxFormatConverter.exe	No ejecutado	283711354050abbc6c0bd6db64a68b7c2339b22f7189cb0b29ae291b63310a56
+NS.Helpers.dll	2.0.0.1	7e167b23a7e982b38aa169502c6b0bc20212efbb9cb159ef308fc268ecdc80ba
+NetworkSkins.dll	1.1.8348.514	01346dbd737bbb734adace92eb39b4978b3c6905ba1d4183c275097009df6d8c
+TMPE.API.dll	11.9.4.25100	247c1b4061c8e9f4ec7d1870fc9e8ad41182d28d8f297b0640ca15761410f127
+CitiesHarmony.API	2.0.0	NuGet declarado, restauración pendiente
+GitInfo	2.1.2	NuGet declarado, restauración pendiente
+Mono.Unofficial.pdb2mdb	4.2.3.4	NuGet declarado, restauración pendiente
+UnifiedUILib	2.2.12	NuGet declarado, restauración pendiente
+Assembly-CSharp.dll	Ausente en entorno	Juego objetivo 1.21.2-f5
+ColossalManaged.dll	Ausente en entorno	Juego objetivo 1.21.2-f5
+ICities.dll	Ausente en entorno	Juego objetivo 1.21.2-f5
+UnityEngine.dll	Ausente en entorno	Juego objetivo 1.21.2-f5
+UnityEngine.UI.dll	Ausente en entorno	Juego objetivo 1.21.2-f5

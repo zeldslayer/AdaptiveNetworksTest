@@ -1,0 +1,9 @@
+﻿ID	Evidencia	Estado
+R01	Compilación aislada con versiones y rutas registradas, sin cambios en instalaciones.	Pendiente
+R02	Matriz de persistencia con datos históricos de procedencia conocida, casos truncados, fallos y recarga controlada.	Pendiente
+R03	Pruebas CRP de cinco elevaciones, vanilla, pausa, cancelación y guardado concurrente o intercalado.	Pendiente
+R04	Registro efectivo por método y escena de Harmony, incluidos objetivos dinámicos, omisiones y conflictos.	Pendiente
+R05	Matriz TM:PE, Network Skins, Network Anarchy, versiones duplicadas y recarga de nivel.	Pendiente
+R06	Procedencia y condiciones de redistribución de dependencias, expresiones y recursos FBX.	Pendiente
+R07	Rendimiento comparado en escenas repetibles con hardware y carga definidos.	Pendiente
+R08	Regresión visual y funcional del editor, flags, tracks, transiciones, LHT/RHT e importación.	Pendiente
